@@ -7,7 +7,7 @@ Personal configuration for [Helix](https://helix-editor.com/).
 Clone this repository directly into Helix's configuration directory:
 
 ```sh
-git clone git@github.com:crazycat256/helix-config.git "${XDG_CONFIG_HOME:-$HOME/.config}/helix"
+git clone https://github.com/crazycat256/helix-config.git "${XDG_CONFIG_HOME:-$HOME/.config}/helix"
 ```
 
 The destination directory must not exist before cloning. To get updates later, run `git -C "${XDG_CONFIG_HOME:-$HOME/.config}/helix" pull`.
